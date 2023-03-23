@@ -1,4 +1,4 @@
-### 统计代码量
+# 统计代码量
 ##### 统计自己代码量
 git log --author="sss" --since=2022-10-01 --until=2022-12-31 --pretty=tformat: --numstat | awk '{ add += $1; subs += $2; loc += $1 - $2 } END { printf "added lines: %s, removed lines: %s, total lines: %s\n", add, subs, loc }' 
 
